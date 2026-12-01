@@ -1,0 +1,85 @@
+-753|Rome is traditionally founded
+-490|The Greeks defeat the Persians at Marathon
+-399|Socrates is sentenced to death in Athens
+-331|Alexander the Great wins the Battle of Gaugamela
+-216|Hannibal crushes the Romans at Cannae
+-146|Rome destroys Carthage
+-27|Augustus becomes Rome's first emperor
+122|Construction of Hadrian's Wall begins
+313|The Edict of Milan grants religious tolerance in the Roman Empire
+410|The Visigoths sack Rome
+622|Muhammad migrates from Mecca to Medina
+732|Charles Martel wins the Battle of Tours
+800|Charlemagne is crowned emperor in Rome
+1096|The First Crusade begins
+1187|Saladin captures Jerusalem
+1206|Genghis Khan is proclaimed ruler of the Mongols
+1271|Marco Polo sets out for China
+1347|The Black Death reaches Europe
+1415|Henry V wins the Battle of Agincourt
+1431|Joan of Arc is burned at the stake
+1498|Vasco da Gama reaches India
+1519|Magellan's expedition sets sail
+1521|Cortes conquers the Aztec capital Tenochtitlan
+1543|Copernicus publishes On the Revolutions of the Heavenly Spheres
+1607|Jamestown is founded in Virginia
+1609|Galileo turns his telescope to the sky
+1618|The Thirty Years' War begins
+1648|The Peace of Westphalia is signed
+1688|The Glorious Revolution overthrows James II
+1769|James Watt patents his improved steam engine
+1775|The American Revolutionary War begins at Lexington and Concord
+1783|The Montgolfier brothers launch the first crewed balloon flight
+1804|Napoleon crowns himself Emperor of the French
+1805|Nelson wins the Battle of Trafalgar
+1825|The Stockton and Darlington Railway opens
+1833|Britain passes the Slavery Abolition Act
+1837|Victoria becomes Queen of the United Kingdom
+1844|Samuel Morse sends the first long-distance telegraph message
+1848|Revolutions sweep across Europe
+1861|The American Civil War begins at Fort Sumter
+1876|Alexander Graham Bell patents the telephone
+1879|Edison demonstrates a practical electric light bulb
+1886|Karl Benz patents the first practical automobile
+1895|Rontgen discovers X-rays
+1896|The first modern Olympic Games open in Athens
+1901|Marconi sends a radio signal across the Atlantic
+1905|Einstein publishes his theory of special relativity
+1908|Ford introduces the Model T
+1911|Amundsen's team reaches the South Pole
+1916|The Battle of the Somme begins
+1920|The 19th Amendment gives American women the vote
+1922|Howard Carter opens Tutankhamun's tomb
+1926|John Logie Baird demonstrates television
+1933|Hitler becomes Chancellor of Germany
+1936|Jesse Owens wins four golds at the Berlin Olympics
+1939|Germany invades Poland
+1940|The Dunkirk evacuation
+1942|The Battle of Midway is fought
+1945|Germany surrenders, ending the war in Europe
+1948|The State of Israel is declared
+1949|NATO is founded
+1950|The Korean War begins
+1953|Watson and Crick describe the structure of DNA
+1955|Rosa Parks refuses to give up her bus seat
+1956|The Suez Crisis erupts
+1959|Fidel Castro takes power in Cuba
+1964|The Beatles appear on The Ed Sullivan Show
+1967|The Six-Day War is fought
+1968|Martin Luther King Jr. is assassinated
+1973|The first handheld mobile phone call is made
+1977|Star Wars premieres in cinemas
+1979|The Iranian Revolution topples the Shah
+1981|IBM launches its Personal Computer
+1987|Black Monday crashes stock markets worldwide
+1994|The Channel Tunnel opens
+1997|Hong Kong returns to Chinese rule
+2003|The Human Genome Project is declared complete
+2005|YouTube is founded
+2006|Twitter launches
+2008|Lehman Brothers collapses
+2010|The Deepwater Horizon oil rig explodes
+2011|Osama bin Laden is killed in Pakistan
+2015|The Paris climate agreement is adopted
+2019|The first image of a black hole is released
+2022|Queen Elizabeth II dies
