@@ -1,2 +1,2 @@
 # Timeline Tangle
-Built by Claude
+Built by Claude for Streamlit
