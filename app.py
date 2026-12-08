@@ -1,6 +1,6 @@
 """Timeline Tangle - Streamlit edition. Run: streamlit run app.py"""
 import math
-from datetime import datetime, timezone, timedelta
+from datetime import date, datetime, timezone, timedelta
 from urllib.parse import quote
 
 import streamlit as st
@@ -67,54 +67,101 @@ header[data-testid="stHeader"]{background:transparent}
 st.markdown(f"<style>{CSS}{gear_css}</style><div aria-hidden='true'>{gear_divs}</div>", unsafe_allow_html=True)
 
 # ---------- state ----------
-day = game.today_utc()
-iso = day.isoformat()
-if st.session_state.get("day") != iso:
-    ids = game.daily_ids(day)
-    st.session_state.update(day=iso, order=game.display_order(day, ids), result=None)
-    qp = st.query_params  # a finished day is restored from the URL, so a refresh keeps your result
+S = st.session_state
+today = max(game.today_utc(), game.LAUNCH)
+S.setdefault("orders", {})   # per-date card order
+S.setdefault("results", {})  # per-date finished results (kept for this session)
+
+
+def sync_url():
+    """Keep the URL in step with the viewed puzzle (and its result, if finished),
+    so a refresh keeps your place and ?d=YYYY-MM-DD links to a specific puzzle."""
+    qp = {"d": S.view.isoformat()}
+    r = S.results.get(S.view.isoformat())
+    if r:
+        qp["o"] = ",".join(str(x["id"]) for x in r["results"])
+        qp["g"] = ",".join("" if x["guess"] is None else str(x["guess"]) for x in r["results"])
+    st.query_params.from_dict(qp)
+
+
+if "view" not in S:  # first load of this session: pick the puzzle from the URL, else today
+    qp = st.query_params
     try:
-        if qp.get("d") == iso:
+        d = date.fromisoformat(qp.get("d", ""))
+    except ValueError:
+        d = today
+    S.view = d if game.LAUNCH <= d <= today else today
+    try:
+        v = S.view.isoformat()
+        if qp.get("d") == v:  # restore a finished game from the URL
+            ids = game.daily_ids(S.view)
             order = [int(x) for x in qp["o"].split(",")]
             raw = (qp.get("g", "") + ",,,,").split(",")[:5]
             if sorted(order) == sorted(ids):
                 for i, g in zip(order, raw):
-                    st.session_state[f"guess_{i}"] = g
-                st.session_state.order = order
-                st.session_state.result = game.score(day, order, dict(zip(order, raw)))
+                    S[f"guess_{v}_{i}"] = g
+                S.orders[v] = order
+                S.results[v] = game.score(S.view, order, dict(zip(order, raw)))
     except (KeyError, ValueError):
         pass
 
+day = min(max(S.view, game.LAUNCH), today)
+S.view = day
+iso = day.isoformat()
+if iso not in S.orders:
+    S.orders[iso] = game.display_order(day, game.daily_ids(day))
+
+
+def go(d):
+    S.view = min(max(d, game.LAUNCH), today)
+    sync_url()
+
+
+def on_pick():
+    if isinstance(S.picker, date):
+        go(S.picker)
+
 
 def move(pos, step):
-    o = st.session_state.order
+    o = S.orders[iso]
     if 0 <= pos + step < len(o):
         o[pos], o[pos + step] = o[pos + step], o[pos]
 
 
 def submit():
-    order = list(st.session_state.order)
-    guesses = {i: st.session_state.get(f"guess_{i}", "") for i in order}
-    st.session_state.result = game.score(day, order, guesses)
-    clean = [str(g) if (g := game.parse_guess(guesses[i])) is not None else "" for i in order]
-    st.query_params.update(d=iso, o=",".join(map(str, order)), g=",".join(clean))
+    order = list(S.orders[iso])
+    guesses = {i: S.get(f"guess_{iso}_{i}", "") for i in order}
+    S.results[iso] = game.score(day, order, guesses)
+    sync_url()
 
 
-res = st.session_state.result
+res = S.results.get(iso)
 byid = {r["id"]: r for r in res["results"]} if res else {}
 
 # ---------- page ----------
+S.picker = day
+n1, n2, n3, n4 = st.columns([1, 3, 1, 2], vertical_alignment="center")
+n1.button("◀", key="prev", help="Previous day's puzzle", on_click=go, args=(day - timedelta(days=1),),
+          disabled=day <= game.LAUNCH, use_container_width=True)
+n2.date_input("Puzzle date", key="picker", min_value=game.LAUNCH, max_value=today, format="YYYY-MM-DD",
+              on_change=on_pick, label_visibility="collapsed")
+n3.button("▶", key="next", help="Next day's puzzle", on_click=go, args=(day + timedelta(days=1),),
+          disabled=day >= today, use_container_width=True)
+n4.button("Today", key="today", on_click=go, args=(today,), disabled=day == today, use_container_width=True)
+
 st.markdown("<h1 class='tt-title'>Timeline Tangle</h1>", unsafe_allow_html=True)
-st.markdown(f"<div class='tt-sub'>Puzzle #{game.puzzle_number(day)} · {iso}</div>", unsafe_allow_html=True)
+tag = "Today" if day == today else "Archive"
+st.markdown(f"<div class='tt-sub'>Puzzle #{game.puzzle_number(day)} · {iso} · {tag}</div>", unsafe_allow_html=True)
 with st.expander("How to play", expanded=not res):
     st.markdown(
         "- Arrange the five events from **oldest (top)** to **newest (bottom)** with the ▲ ▼ buttons.\n"
         "- Correct spot: **+100** each. Perfect order: **+250** bonus.\n"
         "- Optional: guess each year. Exact: **+500 jackpot**. Within 5: +150. Within 10: +75. Further off: −50.\n"
-        "- Use negative years for BCE. Everyone gets the same events each day (UTC).")
+        "- Use negative years for BCE. Everyone gets the same events each day (UTC).\n"
+        "- Missed a day? Use ◀ ▶ or the date picker to play past puzzles, and **Today** to come back.")
 st.markdown("<div class='tt-axis'><span>◀ Oldest</span><span>Newest ▶</span></div>", unsafe_allow_html=True)
 
-for pos, i in enumerate(st.session_state.order):
+for pos, i in enumerate(S.orders[iso]):
     title = game.EVENTS[i][0]
     kind = "card" if not res else ("card_ok" if byid[i]["in_place"] else "card_no")
     with st.container(key=f"{kind}_{i}"):
@@ -132,8 +179,9 @@ for pos, i in enumerate(st.session_state.order):
                 txt += f" · guessed {r['guess']}: <span class='{cls}'>{r['guess_label']} ({r['guess_points']:+d})</span>"
             st.markdown(f"<div class='tt-res'>{txt}</div>", unsafe_allow_html=True)
         else:
-            raw = st.session_state.get(f"guess_{i}", "")
-            st.text_input("Year (optional; negative for BCE)", key=f"guess_{i}", placeholder="e.g. 1969")
+            key = f"guess_{iso}_{i}"
+            raw = S.get(key, "")
+            st.text_input("Year (optional; negative for BCE)", key=key, placeholder="e.g. 1969")
             if raw.strip() and game.parse_guess(raw) is None:
                 st.caption("⚠️ Not a valid year (use whole numbers from -5000 to 3000); it will be ignored.")
 
@@ -148,6 +196,10 @@ else:
     st.code(f"Timeline Tangle #{res['number']}\n"
             + "".join("🟦" if r["in_place"] else "🟥" for r in res["results"]) + f" {res['score']} pts", language=None)
 
-left = datetime.combine(day + timedelta(days=1), datetime.min.time(), timezone.utc) - datetime.now(timezone.utc)
-h, m = divmod(int(left.total_seconds()) // 60, 60)
-st.markdown(f"<div class='tt-next'>Next timeline in {h}h {m:02d}m (00:00 UTC)</div>", unsafe_allow_html=True)
+if day == today:
+    left = datetime.combine(day + timedelta(days=1), datetime.min.time(), timezone.utc) - datetime.now(timezone.utc)
+    h, m = divmod(int(left.total_seconds()) // 60, 60)
+    st.markdown(f"<div class='tt-next'>Next timeline in {h}h {m:02d}m (00:00 UTC)</div>", unsafe_allow_html=True)
+else:
+    st.markdown("<div class='tt-next'>You're playing an archive puzzle. Press <b>Today</b> for the current one.</div>",
+                unsafe_allow_html=True)
