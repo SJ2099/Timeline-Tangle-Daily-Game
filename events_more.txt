@@ -1,135 +1,136 @@
--776|The first recorded Olympic Games are held at Olympia
 -753|Rome is traditionally founded
 -490|The Greeks defeat the Persians at Marathon
 -399|Socrates is sentenced to death in Athens
 -331|Alexander the Great wins the Battle of Gaugamela
--221|Qin Shi Huang unifies China under the Qin dynasty
 -216|Hannibal crushes the Romans at Cannae
 -146|Rome destroys Carthage
--44|Julius Caesar is assassinated in Rome
 -27|Augustus becomes Rome's first emperor
-79|Mount Vesuvius erupts, burying Pompeii and Herculaneum
 122|Construction of Hadrian's Wall begins
 313|The Edict of Milan grants religious tolerance in the Roman Empire
 410|The Visigoths sack Rome
-476|The Western Roman Empire falls
-537|The Hagia Sophia is completed in Constantinople
 622|Muhammad migrates from Mecca to Medina
 732|Charles Martel wins the Battle of Tours
-762|Baghdad is founded as the Abbasid capital
-793|Vikings raid the monastery at Lindisfarne
 800|Charlemagne is crowned emperor in Rome
-868|The Diamond Sutra, the oldest known dated printed book, is produced in China
-962|Otto I is crowned Holy Roman Emperor
-1066|William the Conqueror wins the Battle of Hastings
 1096|The First Crusade begins
 1187|Saladin captures Jerusalem
 1206|Genghis Khan is proclaimed ruler of the Mongols
-1215|King John seals the Magna Carta
-1258|The Mongols sack Baghdad
 1271|Marco Polo sets out for China
-1324|Mansa Musa begins his famous pilgrimage to Mecca
 1347|The Black Death reaches Europe
-1368|The Ming dynasty is established in China
-1381|The English Peasants' Revolt reaches London
-1405|Zheng He begins his first major maritime expedition
 1415|Henry V wins the Battle of Agincourt
-1429|Joan of Arc helps lift the siege of Orléans
 1431|Joan of Arc is burned at the stake
-1453|Constantinople falls to the Ottoman Empire
-1455|Gutenberg's Bible becomes one of the first major books printed with movable type in Europe
-1488|Bartolomeu Dias rounds the southern tip of Africa
-1492|Columbus reaches the Caribbean on his first voyage
 1498|Vasco da Gama reaches India
-1517|Martin Luther publishes his Ninety-Five Theses
 1519|Magellan's expedition sets sail
 1521|Cortes conquers the Aztec capital Tenochtitlan
-1522|Magellan's expedition completes the first circumnavigation of the globe
-1526|Babur establishes the Mughal Empire in India
 1543|Copernicus publishes On the Revolutions of the Heavenly Spheres
-1571|The Battle of Lepanto is fought in the Mediterranean
-1588|England defeats the Spanish Armada
-1600|The English East India Company is founded
-1603|Tokugawa Ieyasu becomes shogun of Japan
 1607|Jamestown is founded in Virginia
 1609|Galileo turns his telescope to the sky
 1618|The Thirty Years' War begins
-1620|The Mayflower reaches Plymouth in North America
-1623|Shakespeare's First Folio is published
-1642|The English Civil War begins
 1648|The Peace of Westphalia is signed
-1649|King Charles I of England is executed
-1666|The Great Fire of London devastates the city
-1683|The Ottoman siege of Vienna is broken
-1687|Isaac Newton publishes the Principia
 1688|The Glorious Revolution overthrows James II
-1712|Thomas Newcomen's first successful commercial steam engine is put to work
-1735|Carl Linnaeus publishes the first edition of Systema Naturae
-1755|A major earthquake devastates Lisbon
 1769|James Watt patents his improved steam engine
 1775|The American Revolutionary War begins at Lexington and Concord
-1781|William Herschel discovers the planet Uranus
 1783|The Montgolfier brothers launch the first crewed balloon flight
-1789|The French Revolution begins with the storming of the Bastille
-1791|The Haitian Revolution begins
-1796|Edward Jenner carries out his pioneering smallpox vaccination
-1799|The Rosetta Stone is discovered in Egypt
 1804|Napoleon crowns himself Emperor of the French
 1805|Nelson wins the Battle of Trafalgar
-1807|Robert Fulton's steamboat makes its first successful commercial voyage
-1815|Napoleon is defeated at the Battle of Waterloo
 1825|The Stockton and Darlington Railway opens
 1833|Britain passes the Slavery Abolition Act
 1837|Victoria becomes Queen of the United Kingdom
-1839|The daguerreotype photographic process is publicly announced
 1844|Samuel Morse sends the first long-distance telegraph message
 1848|Revolutions sweep across Europe
-1859|Charles Darwin publishes On the Origin of Species
 1861|The American Civil War begins at Fort Sumter
-1869|The Suez Canal opens to international shipping
 1876|Alexander Graham Bell patents the telephone
 1879|Edison demonstrates a practical electric light bulb
-1883|The Krakatoa volcano erupts catastrophically
 1886|Karl Benz patents the first practical automobile
+1886|Coca-Cola is first sold in Atlanta
+1889|The Eiffel Tower is completed in Paris
+1889|Nintendo is founded as a playing card company
 1895|Rontgen discovers X-rays
 1896|The first modern Olympic Games open in Athens
 1901|Marconi sends a radio signal across the Atlantic
+1903|Henry Ford founds the Ford Motor Company
 1905|Einstein publishes his theory of special relativity
 1908|Ford introduces the Model T
 1911|Amundsen's team reaches the South Pole
+1911|The Mona Lisa is stolen from the Louvre
 1916|The Battle of the Somme begins
 1920|The 19th Amendment gives American women the vote
 1922|Howard Carter opens Tutankhamun's tomb
+1923|The Walt Disney Company is founded
 1926|John Logie Baird demonstrates television
+1930|The first FIFA World Cup is played in Uruguay
+1932|LEGO is founded in Denmark
 1933|Hitler becomes Chancellor of Germany
 1936|Jesse Owens wins four golds at the Berlin Olympics
+1937|The Golden Gate Bridge opens to traffic
+1937|Toyota Motor Corporation is founded
+1938|Samsung is founded in Korea
 1939|Germany invades Poland
 1940|The Dunkirk evacuation
 1942|The Battle of Midway is fought
+1943|IKEA is founded in Sweden
 1945|Germany surrenders, ending the war in Europe
+1946|The company that becomes Sony is founded in Tokyo
 1948|The State of Israel is declared
 1949|NATO is founded
 1950|The Korean War begins
 1953|Watson and Crick describe the structure of DNA
 1955|Rosa Parks refuses to give up her bus seat
+1955|Ray Kroc opens his first McDonald's franchise
 1956|The Suez Crisis erupts
 1959|Fidel Castro takes power in Cuba
+1962|Sam Walton opens the first Walmart
 1964|The Beatles appear on The Ed Sullivan Show
+1964|The Ford Mustang is launched
 1967|The Six-Day War is fought
 1968|Martin Luther King Jr. is assassinated
+1968|Intel is founded
+1969|The Boeing 747 makes its first flight
+1971|The first Starbucks opens in Seattle
+1972|Atari releases Pong
 1973|The first handheld mobile phone call is made
+1975|Bill Gates and Paul Allen found Microsoft
+1976|Steve Jobs and Steve Wozniak found Apple
 1977|Star Wars premieres in cinemas
 1979|The Iranian Revolution topples the Shah
+1979|The Sony Walkman goes on sale
 1981|IBM launches its Personal Computer
+1983|Nintendo's Famicom goes on sale in Japan
+1984|Apple launches the original Macintosh
+1985|Super Mario Bros. is released
 1987|Black Monday crashes stock markets worldwide
+1989|Nintendo releases the Game Boy
+1991|Linus Torvalds announces Linux
 1994|The Channel Tunnel opens
+1994|Jeff Bezos founds Amazon
+1994|Sony releases the PlayStation in Japan
+1995|Microsoft releases Windows 95
+1995|eBay is founded
+1996|Pokemon Red and Green are released in Japan
 1997|Hong Kong returns to Chinese rule
+1997|Netflix is founded
+1997|The first Harry Potter book is published
+2000|Sony releases the PlayStation 2
+2001|Wikipedia is launched
+2001|Apple releases the iPod
+2001|Microsoft releases the original Xbox
 2003|The Human Genome Project is declared complete
+2003|Tesla is founded
+2004|Gmail launches
 2005|YouTube is founded
 2006|Twitter launches
+2006|Nintendo releases the Wii
+2006|Spotify is founded in Stockholm
 2008|Lehman Brothers collapses
+2008|Google releases the Chrome browser
+2008|Airbnb is founded
+2009|Uber is founded
 2010|The Deepwater Horizon oil rig explodes
+2010|Apple releases the iPad
+2010|Instagram launches
 2011|Osama bin Laden is killed in Pakistan
+2011|Minecraft is fully released
 2015|The Paris climate agreement is adopted
+2017|Nintendo releases the Switch
 2019|The first image of a black hole is released
 2022|Queen Elizabeth II dies
+2022|OpenAI releases ChatGPT
